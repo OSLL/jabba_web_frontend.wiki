@@ -1,4 +1,6 @@
-Welcome to the jabba_web_frontend wiki!
+Welcome to the jabba web frontend wiki!
+
+Documentation about jabba can be found [here](https://github.com/OSLL/jabba/wiki)
 
 [Page about analysis](https://github.com/OSLL/jabba_web_frontend/wiki/Analysis)
 
