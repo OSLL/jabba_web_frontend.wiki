@@ -1,4 +1,4 @@
-This is documentation page about `/analysis`
+This is the documentation page about `/analysis`
 
 ## Repository
 Link to repository to be analyzed. For example, https://github.com/mariadb-corporation/maxscale-jenkins-jobs
