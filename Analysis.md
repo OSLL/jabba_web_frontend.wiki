@@ -3,6 +3,9 @@ This is the documentation page about `/analysis`
 ## Repository
 Link to repository to be analyzed. For example, https://github.com/mariadb-corporation/maxscale-jenkins-jobs
 
+## Checkout target
+Branch (e.g. master) , commit (e.g. 12415f2) or tag (e.g. 1.0.2) that will be analyzed. **Note that if you are specifying a commit or a tag, you first need to fetch a branch that contains them by doing analysis for that branch.**
+
 ## Yaml root
 [Yaml root](https://github.com/OSLL/jabba/wiki/Basic-usage#what-is-yaml-root) of your project
 
